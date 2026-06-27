@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animatat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ════════════════════════════════
+         SITE HEADER — fixed nav
+    ════════════════════════════════ -->
+    <header class="site-header" id="site-header">
+        <a href="index.html" class="header__logo">
+            <img src="images/animatat-logo.png" alt="Animatat">
+        </a>
+        <nav class="header__nav" aria-label="Main navigation">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#works" class="nav-link">Exhibitions &amp; Events</a>
+            <a href="shop/index.html" class="nav-link">Store</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!-- GRAIN OVERLAY -->
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- ════════════════════════════════
+         SPLIT LOGO — top of page, on the dividing line
+    ════════════════════════════════ -->
+    <div class="split-logo-divider">
+        <img src="images/animatat-logo.png" alt="Animatat" class="split-logo-img">
+    </div>
+
+    <!-- ════════════════════════════════
+         HERO INTRO — tagline strip
+    ════════════════════════════════ -->
+    <div class="hero-intro">
+        <p class="hero-intro__text">The artistic life of TATAN shown through the character DICROMATICO</p>
+    </div>
+
+    <!-- ════════════════════════════════
+         HERO — split
+    ════════════════════════════════ -->
+    <section class="hero">
+
+        <!-- LEFT — Prints — White -->
+        <div class="hero__half hero__half--left" id="side-prints">
+
+            <!-- Perspective corridor grid -->
+            <svg class="half-persp" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <!-- Converging lines to vanishing point at right-center (100,50) -->
+                <line x1="0" y1="0"  x2="100" y2="50" class="pl"/>
+                <line x1="0" y1="15" x2="100" y2="50" class="pl pf"/>
+                <line x1="0" y1="28" x2="100" y2="50" class="pl pf"/>
+                <line x1="0" y1="38" x2="100" y2="50" class="pl pf"/>
+                <line x1="0" y1="50" x2="100" y2="50" class="pl ph"/>
+                <line x1="0" y1="62" x2="100" y2="50" class="pl pf"/>
+                <line x1="0" y1="72" x2="100" y2="50" class="pl pf"/>
+                <line x1="0" y1="85" x2="100" y2="50" class="pl pf"/>
+                <line x1="0" y1="100" x2="100" y2="50" class="pl"/>
+                <!-- Cross-section slices -->
+                <line x1="15" y1="7.5"  x2="15" y2="92.5" class="pc"/>
+                <line x1="30" y1="15"   x2="30" y2="85"   class="pc"/>
+                <line x1="45" y1="22.5" x2="45" y2="77.5" class="pc"/>
+                <line x1="60" y1="30"   x2="60" y2="70"   class="pc"/>
+                <line x1="73" y1="36.5" x2="73" y2="63.5" class="pc"/>
+                <line x1="84" y1="42"   x2="84" y2="58"   class="pc"/>
+                <line x1="92" y1="46"   x2="92" y2="54"   class="pc"/>
+            </svg>
+
+            <div class="half-content">
+                <h1 class="half-title">Prints</h1>
+                <div class="half-tree">
+                    <a href="prints/acrylics.html" class="tree-branch">
+                        <span class="branch-arm"></span>
+                        <span class="branch-label">Acrylics</span>
+                    </a>
+                    <a href="prints/lito.html" class="tree-branch">
+                        <span class="branch-arm"></span>
+                        <span class="branch-label">Lito Printing</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT — Digital — Black -->
+        <div class="hero__half hero__half--right" id="side-digital">
+
+            <!-- Perspective corridor grid (mirrored — VP at left-center 0,50) -->
+            <svg class="half-persp" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <line x1="100" y1="0"  x2="0" y2="50" class="pl"/>
+                <line x1="100" y1="15" x2="0" y2="50" class="pl pf"/>
+                <line x1="100" y1="28" x2="0" y2="50" class="pl pf"/>
+                <line x1="100" y1="38" x2="0" y2="50" class="pl pf"/>
+                <line x1="100" y1="50" x2="0" y2="50" class="pl ph"/>
+                <line x1="100" y1="62" x2="0" y2="50" class="pl pf"/>
+                <line x1="100" y1="72" x2="0" y2="50" class="pl pf"/>
+                <line x1="100" y1="85" x2="0" y2="50" class="pl pf"/>
+                <line x1="100" y1="100" x2="0" y2="50" class="pl"/>
+                <line x1="85" y1="7.5"  x2="85" y2="92.5" class="pc"/>
+                <line x1="70" y1="15"   x2="70" y2="85"   class="pc"/>
+                <line x1="55" y1="22.5" x2="55" y2="77.5" class="pc"/>
+                <line x1="40" y1="30"   x2="40" y2="70"   class="pc"/>
+                <line x1="27" y1="36.5" x2="27" y2="63.5" class="pc"/>
+                <line x1="16" y1="42"   x2="16" y2="58"   class="pc"/>
+                <line x1="8"  y1="46"   x2="8"  y2="54"   class="pc"/>
+            </svg>
+
+            <div class="half-content">
+                <h1 class="half-title">Digital</h1>
+                <div class="half-tree">
+                    <a href="digital/2d.html" class="tree-branch">
+                        <span class="branch-label">2D</span>
+                        <span class="branch-arm"></span>
+                    </a>
+                    <a href="digital/3d.html" class="tree-branch">
+                        <span class="branch-label">3D</span>
+                        <span class="branch-arm"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- DICROMATICO character at center seam -->
+        <div class="hero__character-wrap">
+            <img src="images/dicromatico.png" alt="Dicromatico" class="hero__character">
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-hint" aria-label="Scroll to explore">
+            <div class="scroll-hint__bar"></div>
+        </div>
+
+    </section>
+
+
+    <!-- ════════════════════════════════
+         DICROMATICO — split layout
+         LEFT (white): companies worked with
+         RIGHT (black): the character
+    ════════════════════════════════ -->
+    <section class="dicro-section">
+
+        <!-- LEFT — companies placeholder -->
+        <div class="dicro-companies">
+            <p class="companies-overline">Worked With</p>
+            <div class="companies-grid">
+                <div class="company-slot">Logo</div>
+                <div class="company-slot">Logo</div>
+                <div class="company-slot">Logo</div>
+                <div class="company-slot">Logo</div>
+            </div>
+        </div>
+
+        <!-- RIGHT — Dicromatico (black side) -->
+        <div class="dicro-right">
+            <p class="dicro-overline">The Character</p>
+            <h2 class="dicro-title">Dicromatico<span class="accent-dot">.</span></h2>
+
+            <p class="dicro-body">
+                Born from the collision of mind and body.<br>
+                Two forces. One form.
+            </p>
+
+            <div class="dicro-image-wrap">
+                <img src="images/dicromatico-vibrant.png"
+                     alt="Dicromatico — the collision of mind and body"
+                     class="dicro-image">
+            </div>
+
+            <div class="dicro-footer">
+                <a href="#works" class="dicro-cta">
+                    <span>Explore the works</span>
+                    <span class="cta-arrow">→</span>
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ════════════════════════════════
+         WORKS — Preview grid
+    ════════════════════════════════ -->
+    <section class="works-section" id="works">
+        <div class="works-header">
+            <div class="works-header__half works-header__half--left">
+                <span class="works-label">Prints</span>
+                <a href="prints/index.html" class="works-see-all">See all →</a>
+            </div>
+            <div class="works-header__half works-header__half--right">
+                <a href="digital/index.html" class="works-see-all">See all →</a>
+                <span class="works-label">Digital</span>
+            </div>
+        </div>
+
+        <div class="works-grid">
+            <div class="works-col works-col--prints">
+                <div class="work-card work-card--tall">
+                    <img src="images/frontpringts.png" alt="Acrylics" class="work-img">
+                    <div class="work-info">
+                        <span class="work-cat">Acrylic</span>
+                        <span class="work-title">Prints</span>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="images/fontlito.png" alt="Lito Printing" class="work-img">
+                    <div class="work-info">
+                        <span class="work-cat">Lito Printing</span>
+                        <span class="work-title">Litography</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="works-divider" aria-hidden="true">
+                <svg viewBox="0 0 10 1000" preserveAspectRatio="none">
+                    <path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"
+                        d="M5,0 L6,80 L4,180 L7,280 L3,380 L6,480 L4,580 L7,680 L3,780 L5,880 L5,1000"/>
+                </svg>
+            </div>
+
+            <div class="works-col works-col--digital">
+                <div class="work-card">
+                    <div class="work-placeholder">03</div>
+                    <div class="work-info">
+                        <span class="work-cat">2D</span>
+                        <span class="work-title">Title</span>
+                    </div>
+                </div>
+                <div class="work-card work-card--tall">
+                    <div class="work-placeholder">04</div>
+                    <div class="work-info">
+                        <span class="work-cat">3D</span>
+                        <span class="work-title">Title</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════
+         MANIFESTO TICKER
+         Two synced halves: black text (white bg) + white text (black bg)
+    ════════════════════════════════ -->
+    <section class="manifesto-section">
+        <!-- LEFT half — black text, readable on white background -->
+        <div class="manifesto-half manifesto-half--left">
+            <div class="manifesto-track">
+                <span>Animatat</span><span class="divider-dot">·</span>
+                <span>Prints</span><span class="divider-dot">·</span>
+                <span>Digital</span><span class="divider-dot">·</span>
+                <span>Acrylics</span><span class="divider-dot">·</span>
+                <span>Lito</span><span class="divider-dot">·</span>
+                <span>2D</span><span class="divider-dot">·</span>
+                <span>3D</span><span class="divider-dot">·</span>
+                <span>Dicromatico</span><span class="divider-dot">·</span>
+                <span>Animatat</span><span class="divider-dot">·</span>
+                <span>Prints</span><span class="divider-dot">·</span>
+                <span>Digital</span><span class="divider-dot">·</span>
+                <span>Acrylics</span><span class="divider-dot">·</span>
+                <span>Lito</span><span class="divider-dot">·</span>
+                <span>2D</span><span class="divider-dot">·</span>
+                <span>3D</span><span class="divider-dot">·</span>
+                <span>Dicromatico</span><span class="divider-dot">·</span>
+            </div>
+        </div>
+        <!-- RIGHT half — white text, readable on black background -->
+        <div class="manifesto-half manifesto-half--right" aria-hidden="true">
+            <div class="manifesto-track">
+                <span>Animatat</span><span class="divider-dot">·</span>
+                <span>Prints</span><span class="divider-dot">·</span>
+                <span>Digital</span><span class="divider-dot">·</span>
+                <span>Acrylics</span><span class="divider-dot">·</span>
+                <span>Lito</span><span class="divider-dot">·</span>
+                <span>2D</span><span class="divider-dot">·</span>
+                <span>3D</span><span class="divider-dot">·</span>
+                <span>Dicromatico</span><span class="divider-dot">·</span>
+                <span>Animatat</span><span class="divider-dot">·</span>
+                <span>Prints</span><span class="divider-dot">·</span>
+                <span>Digital</span><span class="divider-dot">·</span>
+                <span>Acrylics</span><span class="divider-dot">·</span>
+                <span>Lito</span><span class="divider-dot">·</span>
+                <span>2D</span><span class="divider-dot">·</span>
+                <span>3D</span><span class="divider-dot">·</span>
+                <span>Dicromatico</span><span class="divider-dot">·</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════
+         SHOP TEASER
+    ════════════════════════════════ -->
+    <section class="shop-section">
+        <div class="shop-inner">
+            <div class="shop-text">
+                <p class="shop-overline">The Store</p>
+                <h2 class="shop-title">Own a piece<br>of the duality<span class="accent-dot">.</span></h2>
+                <p class="shop-body">
+                    Limited prints, originals, and digital editions.<br>
+                    Each piece is a fragment.
+                </p>
+                <a href="shop/index.html" class="shop-cta">
+                    Visit the Shop <span>→</span>
+                </a>
+            </div>
+            <div class="shop-accent-block" aria-hidden="true">
+                <div class="shop-block shop-block--white"></div>
+                <div class="shop-block shop-block--black"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════
+         FOOTER
+    ════════════════════════════════ -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <img src="images/animatat-logo.png" alt="Animatat" class="footer-logo">
+                <p class="footer-copy">© 2026 Animatat. All rights reserved.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#" class="footer-link">Instagram</a>
+                <a href="#" class="footer-link">Behance</a>
+                <a href="#" class="footer-link">Shop</a>
+                <a href="#" class="footer-link">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

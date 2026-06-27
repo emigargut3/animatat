@@ -1,0 +1,316 @@
+/* ─── Gallery pages ─────────────────────────────── */
+
+/* Body variants */
+.page-prints  { background: var(--white); color: var(--black); }
+.page-digital { background: var(--black); color: var(--white); }
+
+/* Header on gallery pages — always solid */
+.page-prints  .site-header.scrolled { background: var(--black); }
+.page-digital .site-header.scrolled { background: var(--black); }
+
+/* ─── Gallery hero ──────────────────────────────── */
+.gallery-main {
+    padding-top: 80px; /* clear fixed header */
+}
+
+.gallery-hero {
+    padding: clamp(3rem, 8vw, 7rem) clamp(1.5rem, 6vw, 6rem) clamp(2rem, 5vw, 4rem);
+    border-bottom: 1px solid currentColor;
+    border-bottom-color: rgba(0,0,0,0.08);
+}
+
+.gallery-hero--digital {
+    border-bottom-color: rgba(255,255,255,0.08);
+}
+
+.gallery-hero__breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.45;
+    margin-bottom: 1.5rem;
+}
+
+.gallery-hero__breadcrumb a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.gallery-hero__breadcrumb a:hover { opacity: 1; }
+
+.breadcrumb-sep { opacity: 0.4; }
+
+.gallery-hero__title {
+    font-family: var(--display);
+    font-size: clamp(5rem, 14vw, 16rem);
+    line-height: 0.88;
+    letter-spacing: -0.01em;
+    margin: 0 0 1rem;
+}
+
+.gallery-hero__sub {
+    font-family: var(--mono);
+    font-size: clamp(0.75rem, 1.4vw, 0.9rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.45;
+    margin: 0;
+}
+
+/* ─── Gallery grid ──────────────────────────────── */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+    gap: 1px;
+    padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 6vw, 6rem);
+}
+
+/* ─── Art card ──────────────────────────────────── */
+.art-card {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.35s var(--ease);
+}
+
+.art-card:hover { transform: translateY(-4px); }
+
+.art-card__img-wrap {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: rgba(128,128,128,0.06);
+}
+
+.art-card__img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.55s var(--ease);
+}
+
+.art-card:hover .art-card__img-wrap img {
+    transform: scale(1.04);
+}
+
+/* Empty / placeholder state */
+.art-card--empty .art-card__placeholder {
+    width: 100%;
+    height: 100%;
+}
+
+.page-prints  .art-card__placeholder {
+    background: repeating-linear-gradient(
+        -45deg,
+        rgba(0,0,0,0.03) 0px,
+        rgba(0,0,0,0.03) 1px,
+        transparent 1px,
+        transparent 14px
+    );
+    border: 1px dashed rgba(0,0,0,0.12);
+}
+
+.page-digital .art-card__placeholder {
+    background: repeating-linear-gradient(
+        -45deg,
+        rgba(255,255,255,0.04) 0px,
+        rgba(255,255,255,0.04) 1px,
+        transparent 1px,
+        transparent 14px
+    );
+    border: 1px dashed rgba(255,255,255,0.12);
+}
+
+.art-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1rem 0 0;
+}
+
+.art-card__cat {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    opacity: 0.38;
+}
+
+.art-card__title {
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.art-card--empty .art-card__title {
+    opacity: 0.25;
+}
+
+.art-card__price {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin-top: 0.15rem;
+}
+
+/* ─── The Progress — video section ──────────────── */
+.progress-section {
+    padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 6vw, 6rem);
+}
+
+.page-prints  .progress-section { border-bottom: 1px solid rgba(0,0,0,0.08); }
+.page-digital .progress-section { border-bottom: 1px solid rgba(255,255,255,0.08); }
+
+.progress-inner {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: clamp(2rem, 5vw, 6rem);
+    align-items: center;
+}
+
+.progress-title {
+    font-family: var(--display);
+    font-size: clamp(2.5rem, 5vw, 6rem);
+    line-height: 0.9;
+    margin: 0 0 0.75rem;
+}
+
+.progress-sub {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.38;
+    margin: 0;
+}
+
+.progress-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.progress-video__player {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: top left;
+}
+
+/* ─── Final Result section ───────────────────────── */
+.final-section {
+    padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 6vw, 6rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.page-prints  .final-section { border-bottom: 1px solid rgba(0,0,0,0.08); }
+.page-digital .final-section { border-bottom: 1px solid rgba(255,255,255,0.08); }
+
+.final-title {
+    font-family: var(--display);
+    font-size: clamp(2.5rem, 5vw, 6rem);
+    line-height: 0.9;
+    margin: 0;
+}
+
+.final-sub {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.38;
+    margin: 0;
+}
+
+.final-img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    display: block;
+}
+
+/* Two-image row for final results with multiple pieces */
+.final-imgs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+}
+
+.final-imgs .final-img {
+    max-width: 100%;
+    max-height: 60vh;
+}
+
+.progress-video__placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.page-prints .progress-video__placeholder {
+    background: rgba(0,0,0,0.025);
+    border: 1px dashed rgba(0,0,0,0.18);
+    color: rgba(0,0,0,0.28);
+}
+
+.page-digital .progress-video__placeholder {
+    background: rgba(255,255,255,0.025);
+    border: 1px dashed rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.28);
+}
+
+/* ─── Collection header ─────────────────────────── */
+.collection-header {
+    padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 6vw, 6rem) clamp(1rem, 2vw, 1.5rem);
+    display: flex;
+    align-items: baseline;
+    gap: 2rem;
+    border-bottom: 1px solid transparent;
+}
+
+.page-prints  .collection-header { border-bottom-color: rgba(0,0,0,0.08); }
+.page-digital .collection-header { border-bottom-color: rgba(255,255,255,0.08); }
+
+.collection-title {
+    font-family: var(--display);
+    font-size: clamp(2.5rem, 5vw, 6rem);
+    line-height: 0.9;
+    margin: 0;
+}
+
+.collection-sub {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.38;
+    margin: 0;
+}
+
+/* ─── Responsive ────────────────────────────────── */
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 1.5rem 1rem;
+        gap: 0.75rem;
+    }
+    .progress-inner {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
